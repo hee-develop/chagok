@@ -2,7 +2,6 @@
 <!-- 차곡 색 토큰(tokens.json 다크 팔레트). 차량 화면은 이 다크 팔레트 하나만 쓴다. bg_base는 차량 화면 시안 값 #0F0F0F. 이름은 토큰 이름의 - 를 _ 로 바꾼 것 -->
 <resources>
     <color name="bg_base">#0f0f0f</color>
-    <color name="bg_behind">#121212</color>
     <color name="scrim">#80000000</color>
     <color name="surface_100">#161616</color>
     <color name="surface_200">#1f1f1f</color>
@@ -16,10 +15,7 @@
     <color name="accent">#ffffff</color>
     <color name="on_accent">#0b0b0b</color>
     <color name="accent_ink">#ffffff</color>
-    <color name="accent_tint">#2effffff</color>
     <color name="care">#ffb547</color>
-    <color name="on_care">#0b0b0b</color>
     <color name="care_ink">#ffe3b8</color>
     <color name="care_label">#ffd08a</color>
-    <color name="care_tint">#14ffb547</color>
 </resources>

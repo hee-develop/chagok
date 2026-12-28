@@ -386,5 +386,3 @@ export function createFamilyGroups({
     trackedCreateSources: () => familyCreates.size,
   };
 }
-
-export type FamilyGroups = ReturnType<typeof createFamilyGroups>;
