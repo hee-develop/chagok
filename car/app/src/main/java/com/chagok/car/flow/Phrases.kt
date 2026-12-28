@@ -173,9 +173,7 @@ object Phrases {
     /** "{말}은/는": 받침이 있으면 "은", 없으면 "는". */
     fun eunNeun(word: String): String = word + if (hasBatchim(word)) "은" else "는"
 
-    /** "{말}와/과": 받침이 있으면 "과", 없으면 "와". */
-    fun waGwa(word: String): String = word + waGwaJosa(word)
-
+    /** "와/과": 받침이 있으면 "과", 없으면 "와". */
     private fun waGwaJosa(word: String) = if (hasBatchim(word)) "과" else "와"
 
     private fun iGaJosa(word: String) = if (hasBatchim(word)) "이" else "가"

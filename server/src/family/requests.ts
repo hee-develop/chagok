@@ -253,4 +253,3 @@ export function createRequestStore() {
     size: () => records.size,
   };
 }
-export type RequestStore = ReturnType<typeof createRequestStore>;

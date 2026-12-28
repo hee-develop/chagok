@@ -23,11 +23,9 @@
     <dimen name="radius_pill">999dp</dimen>
     <!-- 크기 -->
     <dimen name="size_button">68dp</dimen>
-    <dimen name="size_check">68dp</dimen>
     <dimen name="size_chip">60dp</dimen>
     <dimen name="size_mark">48dp</dimen>
     <dimen name="size_mark_s">40dp</dimen>
-    <dimen name="size_logo_min">24dp</dimen>
     <dimen name="size_card_w">800dp</dimen>
     <dimen name="size_card_h">592dp</dimen>
     <!-- 컴포넌트 규격(README) -->
@@ -62,7 +60,6 @@
     <dimen name="ducking_icon">18dp</dimen>
     <dimen name="ducking_text">16dp</dimen>
     <dimen name="dismiss_bar_h">6dp</dimen>
-    <dimen name="shadow_card_blur">60dp</dimen>
     <dimen name="shadow_card_dy">24dp</dimen>
     <dimen name="press_ring">6dp</dimen>
     <!-- 기준 창 -->

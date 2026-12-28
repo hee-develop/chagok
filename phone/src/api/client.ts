@@ -8,6 +8,3 @@ const baseUrl = process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:8787';
 
 // 차와 연결하면(폰 토큰이 있으면) 모든 요청에 토큰을 붙여 운전자 자리로 다룬다. 연결 전에는 토큰이 없어 기본 자리다(계약: docs/pairing.md).
 export const api = hc<AppType>(baseUrl, { headers: authHeaders(session), fetch: withSessionReset(session) });
-
-// AppType 추론 확인용: any가 아니라 { ok: true } 응답 타입이어야 한다.
-export const fetchHealth = () => api.health.$get();

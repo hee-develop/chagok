@@ -25,9 +25,6 @@ class FakeRoute private constructor(val destination: Place, val points: List<Lat
     /** 가짜 경로의 소요 시간. 길이 / [SPEED_KMH] */
     val duration: Duration get() = Duration.ofMillis((lengthMeters / (SPEED_KMH * 1000.0 / 3600.0) * 1000.0).toLong())
 
-    /** i번째 꼭짓점까지의 누적 거리(미터) */
-    fun distanceAt(index: Int): Double = cumulative[index]
-
     /** 출발점 뒤 꺾이는 꼭짓점 수(출발점·목적지 제외) */
     val bendCount: Int get() = (points.size - 2).coerceAtLeast(0)
 
